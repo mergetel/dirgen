@@ -250,5 +250,14 @@
     "tiers": 4,
     "name": "PromoStash",
     "tagline": "Your tool deserves to be listed somewhere"
+  },
+  {
+    "date": "2026-11-29",
+    "seed": "15i4ymh",
+    "niche": "nocode",
+    "vibe": "brutalist",
+    "tiers": 2,
+    "name": "StackBucket",
+    "tagline": "Launch here, then launch everywhere else"
   }
 ]
