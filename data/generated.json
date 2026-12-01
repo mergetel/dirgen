@@ -259,5 +259,14 @@
     "tiers": 2,
     "name": "StackBucket",
     "tagline": "Launch here, then launch everywhere else"
+  },
+  {
+    "date": "2026-12-01",
+    "seed": "1itd0l8",
+    "niche": "productivity",
+    "vibe": "cozy",
+    "tiers": 2,
+    "name": "PivotSpottr",
+    "tagline": "Hand-picked by an algorithm we wrote yesterday"
   }
 ]
