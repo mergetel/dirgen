@@ -268,5 +268,14 @@
     "tiers": 2,
     "name": "PivotSpottr",
     "tagline": "Hand-picked by an algorithm we wrote yesterday"
+  },
+  {
+    "date": "2026-12-02",
+    "seed": "1jnbto5",
+    "niche": "dev",
+    "vibe": "minimal",
+    "tiers": 4,
+    "name": "Pitchville",
+    "tagline": "Backlinks for the people"
   }
 ]
