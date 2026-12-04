@@ -286,5 +286,14 @@
     "tiers": 5,
     "name": "BootJar",
     "tagline": "Your tool deserves to be listed somewhere"
+  },
+  {
+    "date": "2026-12-04",
+    "seed": "1hze7ib",
+    "niche": "productivity",
+    "vibe": "hustle",
+    "tiers": 4,
+    "name": "BadgeHQ",
+    "tagline": "Curated by vibes, sorted by checkout"
   }
 ]
