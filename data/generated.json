@@ -295,5 +295,14 @@
     "tiers": 4,
     "name": "BadgeHQ",
     "tagline": "Curated by vibes, sorted by checkout"
+  },
+  {
+    "date": "2026-12-05",
+    "seed": "1hpeltc",
+    "niche": "nocode",
+    "vibe": "minimal",
+    "tiers": 5,
+    "name": "Featureverse",
+    "tagline": "Hand-picked by an algorithm we wrote yesterday"
   }
 ]
