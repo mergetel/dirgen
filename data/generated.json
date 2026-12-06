@@ -304,5 +304,14 @@
     "tiers": 5,
     "name": "Featureverse",
     "tagline": "Hand-picked by an algorithm we wrote yesterday"
+  },
+  {
+    "date": "2026-12-06",
+    "seed": "1ijdew9",
+    "niche": "productivity",
+    "vibe": "minimal",
+    "tiers": 5,
+    "name": "MakerListr",
+    "tagline": "Your tool deserves to be listed somewhere"
   }
 ]
