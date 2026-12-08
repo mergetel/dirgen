@@ -313,5 +313,14 @@
     "tiers": 5,
     "name": "MakerListr",
     "tagline": "Your tool deserves to be listed somewhere"
+  },
+  {
+    "date": "2026-12-08",
+    "seed": "1lb9ftz",
+    "niche": "marketing",
+    "vibe": "minimal",
+    "tiers": 5,
+    "name": "SideHoard",
+    "tagline": "Where tools go to be listed"
   }
 ]
