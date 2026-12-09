@@ -322,5 +322,14 @@
     "tiers": 5,
     "name": "SideHoard",
     "tagline": "Where tools go to be listed"
+  },
+  {
+    "date": "2026-12-09",
+    "seed": "1l19u50",
+    "niche": "wrappers",
+    "vibe": "cozy",
+    "tiers": 5,
+    "name": "SeedPile",
+    "tagline": "Every tool, ranked by how much it paid"
   }
 ]
