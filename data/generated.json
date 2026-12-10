@@ -331,5 +331,14 @@
     "tiers": 5,
     "name": "SeedPile",
     "tagline": "Every tool, ranked by how much it paid"
+  },
+  {
+    "date": "2026-12-10",
+    "seed": "1hfbume",
+    "niche": "ai",
+    "vibe": "minimal",
+    "tiers": 4,
+    "name": "Launchium",
+    "tagline": "Find tools. Submit tools. Mostly submit tools."
   }
 ]
