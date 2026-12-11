@@ -340,5 +340,14 @@
     "tiers": 4,
     "name": "Launchium",
     "tagline": "Find tools. Submit tools. Mostly submit tools."
+  },
+  {
+    "date": "2026-12-11",
+    "seed": "1hpbgbd",
+    "niche": "productivity",
+    "vibe": "cozy",
+    "tiers": 5,
+    "name": "GrowthDrop",
+    "tagline": "Built in a weekend. Listing since Sunday."
   }
 ]
