@@ -349,5 +349,14 @@
     "tiers": 5,
     "name": "GrowthDrop",
     "tagline": "Built in a weekend. Listing since Sunday."
+  },
+  {
+    "date": "2026-12-12",
+    "seed": "1gvcn8g",
+    "niche": "productivity",
+    "vibe": "hustle",
+    "tiers": 2,
+    "name": "FounderVault",
+    "tagline": "Backlinks for the people"
   }
 ]
