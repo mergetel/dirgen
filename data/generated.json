@@ -376,5 +376,14 @@
     "tiers": 2,
     "name": "ToolHoard",
     "tagline": "Discover tools before they discover pricing"
+  },
+  {
+    "date": "2026-12-15",
+    "seed": "1it9v39",
+    "niche": "ai",
+    "vibe": "cozy",
+    "tiers": 4,
+    "name": "NicheScoutr",
+    "tagline": "Every tool, ranked by how much it paid"
   }
 ]
