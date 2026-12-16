@@ -385,5 +385,14 @@
     "tiers": 4,
     "name": "NicheScoutr",
     "tagline": "Every tool, ranked by how much it paid"
+  },
+  {
+    "date": "2026-12-16",
+    "seed": "1hzb20c",
+    "niche": "dev",
+    "vibe": "hustle",
+    "tiers": 2,
+    "name": "LaunchNest",
+    "tagline": "Discover tools before they discover pricing"
   }
 ]
