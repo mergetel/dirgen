@@ -394,5 +394,14 @@
     "tiers": 2,
     "name": "LaunchNest",
     "tagline": "Discover tools before they discover pricing"
+  },
+  {
+    "date": "2026-12-17",
+    "seed": "1i9anpb",
+    "niche": "ai",
+    "vibe": "brutalist",
+    "tiers": 2,
+    "name": "ToolDrop",
+    "tagline": "Your tool deserves to be listed somewhere"
   }
 ]
