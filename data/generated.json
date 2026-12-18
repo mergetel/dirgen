@@ -403,5 +403,14 @@
     "tiers": 2,
     "name": "ToolDrop",
     "tagline": "Your tool deserves to be listed somewhere"
+  },
+  {
+    "date": "2026-12-18",
+    "seed": "1jn8o66",
+    "niche": "productivity",
+    "vibe": "minimal",
+    "tiers": 5,
+    "name": "Upvoteopia",
+    "tagline": "Discover tools before they discover pricing"
   }
 ]
