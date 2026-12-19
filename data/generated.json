@@ -412,5 +412,14 @@
     "tiers": 5,
     "name": "Upvoteopia",
     "tagline": "Discover tools before they discover pricing"
+  },
+  {
+    "date": "2026-12-19",
+    "seed": "1jx89v5",
+    "niche": "dev",
+    "vibe": "brutalist",
+    "tiers": 2,
+    "name": "SideListr",
+    "tagline": "Hand-picked by an algorithm we wrote yesterday"
   }
 ]
