@@ -421,5 +421,14 @@
     "tiers": 2,
     "name": "SideListr",
     "tagline": "Hand-picked by an algorithm we wrote yesterday"
+  },
+  {
+    "date": "2026-12-20",
+    "seed": "p4d8d9",
+    "niche": "dev",
+    "vibe": "brutalist",
+    "tiers": 3,
+    "name": "HustleScoutr",
+    "tagline": "The #1 place to find the #1 tools"
   }
 ]
