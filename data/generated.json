@@ -439,5 +439,14 @@
     "tiers": 3,
     "name": "Backlinkzilla",
     "tagline": "Backlinks for the people"
+  },
+  {
+    "date": "2026-12-22",
+    "seed": "oke0zb",
+    "niche": "nocode",
+    "vibe": "brutalist",
+    "tiers": 3,
+    "name": "Featurely",
+    "tagline": "Launch here, then launch everywhere else"
   }
 ]
