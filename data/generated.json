@@ -448,5 +448,14 @@
     "tiers": 3,
     "name": "Featurely",
     "tagline": "Launch here, then launch everywhere else"
+  },
+  {
+    "date": "2026-12-23",
+    "seed": "oaefac",
+    "niche": "ai",
+    "vibe": "brutalist",
+    "tiers": 2,
+    "name": "Submitster",
+    "tagline": "The only directory you need until the next one"
   }
 ]
