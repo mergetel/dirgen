@@ -457,5 +457,14 @@
     "tiers": 2,
     "name": "Submitster",
     "tagline": "The only directory you need until the next one"
+  },
+  {
+    "date": "2026-12-24",
+    "seed": "o0etld",
+    "niche": "wrappers",
+    "vibe": "brutalist",
+    "tiers": 5,
+    "name": "SeedHeap",
+    "tagline": "Launch here, then launch everywhere else"
   }
 ]
