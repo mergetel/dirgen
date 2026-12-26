@@ -475,5 +475,14 @@
     "tiers": 4,
     "name": "MakerDump",
     "tagline": "Find tools. Submit tools. Mostly submit tools."
+  },
+  {
+    "date": "2026-12-26",
+    "seed": "ngfm7f",
+    "niche": "dev",
+    "vibe": "minimal",
+    "tiers": 4,
+    "name": "Backlinkpalooza",
+    "tagline": "Built in a weekend. Listing since Sunday."
   }
 ]
