@@ -484,5 +484,14 @@
     "tiers": 4,
     "name": "Backlinkpalooza",
     "tagline": "Built in a weekend. Listing since Sunday."
+  },
+  {
+    "date": "2026-12-27",
+    "seed": "n6g0ig",
+    "niche": "wrappers",
+    "vibe": "hustle",
+    "tiers": 4,
+    "name": "Listium",
+    "tagline": "Hand-picked by an algorithm we wrote yesterday"
   }
 ]
