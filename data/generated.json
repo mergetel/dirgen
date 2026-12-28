@@ -493,5 +493,14 @@
     "tiers": 4,
     "name": "Listium",
     "tagline": "Hand-picked by an algorithm we wrote yesterday"
+  },
+  {
+    "date": "2026-12-28",
+    "seed": "mwgeth",
+    "niche": "dev",
+    "vibe": "brutalist",
+    "tiers": 4,
+    "name": "FounderFindr",
+    "tagline": "Find tools. Submit tools. Mostly submit tools."
   }
 ]
