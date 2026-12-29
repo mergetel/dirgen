@@ -502,5 +502,14 @@
     "tiers": 4,
     "name": "FounderFindr",
     "tagline": "Find tools. Submit tools. Mostly submit tools."
+  },
+  {
+    "date": "2026-12-29",
+    "seed": "mmgt4i",
+    "niche": "wrappers",
+    "vibe": "cozy",
+    "tiers": 5,
+    "name": "BootHuntr",
+    "tagline": "The #1 place to find the #1 tools"
   }
 ]
