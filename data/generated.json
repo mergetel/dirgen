@@ -520,5 +520,14 @@
     "tiers": 5,
     "name": "Pitchzilla",
     "tagline": "Hand-picked by an algorithm we wrote yesterday"
+  },
+  {
+    "date": "2026-12-31",
+    "seed": "nqc2ef",
+    "niche": "dev",
+    "vibe": "minimal",
+    "tiers": 5,
+    "name": "SideYard",
+    "tagline": "Built in a weekend. Listing since Sunday."
   }
 ]
