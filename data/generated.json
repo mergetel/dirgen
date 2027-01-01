@@ -529,5 +529,14 @@
     "tiers": 5,
     "name": "SideYard",
     "tagline": "Built in a weekend. Listing since Sunday."
+  },
+  {
+    "date": "2027-01-01",
+    "seed": "1nn754z",
+    "niche": "ai",
+    "vibe": "brutalist",
+    "tiers": 5,
+    "name": "GrowthHuntr",
+    "tagline": "Your tool deserves to be listed somewhere"
   }
 ]
